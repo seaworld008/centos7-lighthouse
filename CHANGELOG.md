@@ -5,6 +5,14 @@
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-04
+
+补充旧版 Windows Server 跳板机迁移附录。
+
+### Added
+
+- 增加 Windows Server 2012 R2 → 2022 Standard 平行迁移附录和脱敏实战报告，记录备份、客户端恢复、免登录重启、安全组复用、原 IP 切换、退订和回滚。（verified-on-real-run：业务切换和重启通过，完整安全验收待完成。untested：Windows Server 2025。）
+
 ## [0.7.0] - 2026-11-19
 
 升级后集中体检的经验：约 38 台阿里云/华为云机器（17 台由本技能升级到 9.8/10.2），`verify.sh` 全绿但几天后才暴露的问题（报告：`field-reports/2026-11-19-fleet-post-upgrade-audit.md`）。

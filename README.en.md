@@ -64,3 +64,7 @@ AI agents do most of the reading, running, improving and documenting in this rep
 ## License
 
 [MIT](LICENSE). Built on AlmaLinux [ELevate](https://wiki.almalinux.org/elevate/) and [Leapp](https://github.com/oamg/leapp).
+
+## Appendix · Legacy Windows Server migration
+
+The [legacy Windows Server appendix](appendices/windows-server-migration.md) documents a side-by-side move from Windows Server 2012 R2 to 2022 Standard, including backup, application recovery, IP cutover, unattended reboot validation, and rollback. The appendix is in Chinese.
