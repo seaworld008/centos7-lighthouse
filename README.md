@@ -151,4 +151,8 @@ Agent 请先读 [AGENTS.md](AGENTS.md)。人类贡献者请看 [CONTRIBUTING.md]
 
 [MIT](LICENSE)。本项目基于 AlmaLinux 的 [ELevate](https://wiki.almalinux.org/elevate/) 与 [Leapp](https://github.com/oamg/leapp)，向这些项目致谢。
 
+## 附录 · 旧版 Windows Server 迁移
+
+[Windows Server 2012 R2 跳板机迁移附录](appendices/windows-server-migration.md)记录平行迁移到 Windows Server 2022 Standard 的备份、应用恢复、网络切换、免登录重启验收与回滚。
+
 <div align="center"><sub>如果它帮你的服务器平稳上岸，点个 ⭐ 让更多人看到这座灯塔。</sub></div>
